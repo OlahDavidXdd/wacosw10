@@ -1,0 +1,7 @@
+# Local OS/editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local checkout and generated artifacts created by the build workflow
+/WacOS/
